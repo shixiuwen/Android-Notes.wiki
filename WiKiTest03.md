@@ -22,7 +22,7 @@
                 //TODO
                 switch (type) {
                     case EDIT_ROOM_NAME:
-                        mModel.toastHintText(R.string.im_room_name_to_long);
+                        mModel.toastHintText(R.string.im_room_name_to_long);  //mModel.toastHintText(R.string.im_room_name_to_long)
                         break;
                     case EDIT_NICK_NAME:
                         mModel.toastHintText(R.string.im_nick_name_to_long);
